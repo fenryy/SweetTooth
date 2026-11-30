@@ -5,7 +5,7 @@ let produtos = [];
 
 async function carregarCarrinho() {
     try {
-        const resposta = await fetch("http://localhost:3333/api/produtos");
+        const resposta = await fetch("/api/produtos");
 
         produtos = await resposta.json();
 

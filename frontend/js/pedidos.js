@@ -14,7 +14,7 @@ async function mostrarResumo() {
     }
 
     try {
-        const resposta = await fetch("http://localhost:3333/api/produtos");
+        const resposta = await fetch("/api/produtos");
 
         if (!resposta.ok) {
             throw new Error("Erro ao buscar produtos.");
@@ -92,7 +92,7 @@ document.getElementById("form-pedido").addEventListener("submit", async function
     };
 
     try {
-        const resposta = await fetch("http://localhost:3333/api/pedidos", {
+        const resposta = await fetch("/api/pedidos", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -127,7 +127,7 @@ async function carregarHistorico() {
     if (!lista) return;
 
     try {
-        const resposta = await fetch("http://localhost:3333/api/pedidos", {
+        const resposta = await fetch("/api/pedidos", {
             credentials: "include"
         });
 

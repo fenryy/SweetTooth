@@ -25,7 +25,7 @@ async function carregarProdutos() {
     const lista = document.getElementById("lista-produtos");
 
     try {
-        const resposta = await fetch("http://localhost:3333/api/produtos");
+        const resposta = await fetch("/api/produtos");
 
         if (!resposta.ok) {
             throw new Error("Erro ao buscar produtos");

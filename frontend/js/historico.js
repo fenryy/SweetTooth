@@ -2,7 +2,7 @@ async function carregarPedidos() {
     const lista = document.getElementById("lista-pedidos");
 
     try {
-        const resposta = await fetch("http://localhost:3333/api/pedidos", {
+        const resposta = await fetch("/api/pedidos", {
             credentials: "include"
         });
 

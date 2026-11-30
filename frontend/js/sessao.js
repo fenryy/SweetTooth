@@ -1,4 +1,4 @@
-const API = "http://localhost:3333/api/usuarios";
+const API = "/api/usuarios";
 
 const botaoSair = document.getElementById("botao-sair");
 
