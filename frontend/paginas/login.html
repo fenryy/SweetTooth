@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sweet Tooth</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <div class="menu">
+            <a href="login.html">Entrar</a>
+            <a href="../index.html">Início</a>
+            <a href="../index.html#catalogo">Catálogo</a>
+            <a href="personalizado.html">Personalize</a>
+            <a href="carrinho.html">Carrinho</a>
+            <a href="pedidos.html">Pedidos</a>
+            <a href="sobre.html">Sobre nós</a>
+
+            <button id="botao-sair" style="display: none;">
+                Sair
+            </button>
+        </div>
+
+    </nav>
+    <main class="pagina-conta">
+
+        <h1>Entre na sua conta</h1>
+
+        <form id="form-login">
+
+            <input type="email" id="email" placeholder="E-mail" required>
+
+            <input type="password" id="senha" placeholder="Senha" required>
+
+            <button type="submit">Entrar</button>
+
+            <p id="mensagem"></p>
+
+        </form>
+
+        <p>Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+
+    </main>
+
+    <script src="../js/conta.js"></script>
+    <script src="../js/sessao.js"></script>
+
+</body>
+
+</html>

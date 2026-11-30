@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu carrinho - Sweet Tooth</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <div class="menu">
+            <a href="login.html">Entrar</a>
+            <a href="../index.html">Início</a>
+            <a href="../index.html#catalogo">Catálogo</a>
+            <a href="personalizado.html">Personalize</a>
+            <a href="carrinho.html">Carrinho</a>
+            <a href="pedidos.html">Pedidos</a>
+            <a href="sobre.html">Sobre nós</a>
+
+            <button id="botao-sair" style="display: none;">
+                Sair
+            </button>
+        </div>
+
+    </nav>
+
+    <main class="pagina-carrinho">
+
+        <h1>Meu carrinho</h1>
+
+        <p class="texto-carrinho">
+            Confira seus brigadeiros antes de continuar!
+        </p>
+
+        <div id="lista-carrinho">
+            <p>Carregando carrinho...</p>
+        </div>
+
+        <section class="resumo-carrinho">
+
+            <h2>Resumo do pedido</h2>
+
+            <p>Total:</p>
+
+            <p id="total-carrinho">R$ 0,00</p>
+
+            <a href="../index.html#catalogo" class="botao-continuar">
+                Continuar comprando
+            </a>
+        </section>
+        <center> <a href="pedidos.html" class="botao-finalizar">
+                Finalizar pedido
+            </a> </center>
+        </section>
+    </main>
+
+    <script src="../js/carrinho.js"></script>
+    <script src="../js/sessao.js"></script>
+</body>
+
+</html>

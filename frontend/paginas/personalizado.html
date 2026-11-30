@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<title>Personalize seu brigadeiro - Sweet Tooth</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <div class="menu">
+            <a href="login.html">Entrar</a>
+            <a href="../index.html">Início</a>
+            <a href="../index.html#catalogo">Catálogo</a>
+            <a href="personalizado.html">Personalize</a>
+            <a href="carrinho.html">Carrinho</a>
+            <a href="pedidos.html">Pedidos</a>
+            <a href="sobre.html">Sobre nós</a>
+
+            <button id="botao-sair" style="display: none;">
+                Sair
+            </button>
+        </div>
+
+    </nav>
+
+    <main class="personalizacao">
+
+        <h1>Monte seu brigadeiro!</h1>
+
+        <p class="descricao">
+            Escolha seus ingredientes favoritos e crie um brigadeiro do seu jeito.
+        </p>
+
+        <form id="form-personalizado">
+
+            <section class="opcao">
+                <h2>1. Sabor da massa</h2>
+                <select id="massa" required>
+                    <option value="">Escolha o sabor</option>
+                    <option value="chocolate">Chocolate</option>
+                    <option value="branco">Chocolate branco</option>
+                    <option value="ninho">Leite Ninho</option>
+                    <option value="morango">Morango</option>
+                    <option value="pistache">Pistache</option>
+                </select>
+            </section>
+
+            <section class="opcao">
+                <h2>2. Formato</h2>
+                <select id="formato" required>
+                    <option value="">Escolha o formato</option>
+                    <option value="redondo">Redondo</option>
+                    <option value="quadrado">Quadrado</option>
+                    <option value="coracao">Coração</option>
+                    <option value="estrela">Estrela</option>
+                    <option value="mini">Mini brigadeiro</option>
+                </select>
+            </section>
+
+            <section class="opcao">
+                <h2>3. Recheio</h2>
+                <select id="recheio">
+                    <option value="nenhum">Não adicionar recheio</option>
+                    <option value="nutella">Nutella</option>
+                    <option value="doce-leite">Doce de leite</option>
+                    <option value="brigadeiro">Brigadeiro tradicional</option>
+                    <option value="beijinho">Beijinho</option>
+                    <option value="morango">Morango</option>
+                </select>
+            </section>
+
+            <section class="opcao">
+                <h2>4. Confeito</h2>
+                <select id="confeito">
+                    <option value="nenhum">Não adicionar confeito</option>
+                    <option value="granulado">Granulado</option>
+                    <option value="colorido">Granulado colorido</option>
+                    <option value="coco">Coco ralado</option>
+                    <option value="pacoca">Paçoca</option>
+                    <option value="leite">Leite em pó</option>
+                </select>
+            </section>
+
+            <section class="opcao">
+                <h2>5. Cor</h2>
+                <select id="cor">
+                    <option value="nenhum">Não adicionar corante</option>
+                    <option value="rosa">Rosa</option>
+                    <option value="azul">Azul</option>
+                    <option value="amarelo">Amarelo</option>
+                    <option value="verde">Verde</option>
+                    <option value="lilas">Lilás</option>
+                </select>
+            </section>
+
+            <section class="opcao">
+                <h2>6. Quantidade</h2>
+                <input type="number" id="quantidade" min="1" value="1" required>
+            </section>
+
+            <section class="resumo">
+                <h2>Seu brigadeiro</h2>
+                <p>Valor por unidade:</p>
+                <p id="preco-unitario">R$ 0,00</p>
+                <p>Valor total:</p>
+                <p id="preco-total">R$ 0,00</p>
+                <button type="button" id="adicionar-carrinho">
+                    Adicionar ao carrinho
+                </button>
+            </section>
+        </form>
+    </main>
+
+    <script src="../js/personalizado.js"></script>
+    <script src="../js/sessao.js"></script>
+</body>
+
+</html>
